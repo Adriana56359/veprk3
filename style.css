@@ -1,0 +1,167 @@
+
+/* --- Загальні стилі та кольорова палітра --- */
+:root {
+    --bg-main: #0a0a0a; /* Майже чорний фон */
+    --bg-secondary: #121212; /* Темніший сірий для секцій */
+    --text-primary: #e0e0e0; /* Світлий текст для читабельності */
+    --accent-blue: #1E90FF; /* Яскравий електричний синій (акцент) */
+    --accent-hover: #00BFFF; /* Світліший синій для ефектів наведення */
+    --border-color: #444; /* Колір ліній та розділювачів */
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-primary);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    text-align: center;
+}
+
+/* --- Типографія --- */
+h1, h2, h3 {
+    color: var(--accent-blue);
+    text-transform: uppercase;
+}
+
+a {
+    color: var(--accent-blue);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--accent-hover);
+    text-decoration: underline;
+}
+
+/* --- Навігація --- */
+nav {
+    background-color: var(--bg-secondary);
+    padding: 1rem 0;
+    border-bottom: 2px solid var(--accent-blue);
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+}
+
+nav .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+}
+
+nav ul li a {
+    color: var(--text-primary);
+    padding: 0.5rem 1rem;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+nav ul li a:hover {
+    color: var(--accent-blue);
+    text-decoration: none;
+}
+
+/* --- Основний контент та картки товарів --- */
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+.product-card {
+    background-color: var(--bg-secondary);
+    border: 1px solid var(--border-color);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
+    border-radius: 5px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-blue); /* Підсвічування картки при наведенні */
+}
+
+.product-card h3 {
+    color: var(--accent-hover);
+}
+
+.btn-buy {
+    background-color: var(--accent-blue);
+    color: var(--bg-main);
+    padding: 10px 15px;
+    border: none;
+    border-radius: 3px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.btn-buy:hover {
+    background-color: var(--accent-hover);
+}
+
+/* --- Футер --- */
+footer {
+    background-color: var(--bg-secondary);
+    text-align: center;
+    padding: 1rem 0;
+    border-top: 1px solid var(--border-color);
+    margin-top: 2rem;
+}
+
+head {
+    background-color: black;
+    color: rgb(10, 99, 184)
+}
+
+header {
+    background-color: black;
+    color: rgb(10, 99, 184)
+}
+
+nav {
+    background-color: black;
+    color: rgb(10, 99, 184)
+}
+
+main {
+    background-color: black;
+    color: rgb(10, 99, 184)
+}
+
+main img {
+    height: 15px;
+}
+
+article img {
+    height: 200px;
+    width: 225;
+}
+
+.sections {
+    display: flex;
+    gap: 20px; 
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+.sections article {
+    width: calc(50% - 10px); 
+    flex: 1; 
+    padding: 15px;
+    border: 1px solid rgb(10, 99, 184);
+    min-width: 200px; 
+}
